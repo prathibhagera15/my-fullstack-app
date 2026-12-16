@@ -1,8 +1,9 @@
 import axios from "axios";
-import { API_ENDPOINTS } from "../constants.tsx/apiEndpoints";
+
+const API_URL = `${import.meta.env.VITE_API_URL}/api/auth/login`;
 
 export const loginUser = async (email: string, password: string) => {
-  const response = await axios.post(API_ENDPOINTS.LOGIN, {
+  const response = await axios.post(API_URL, {
     email,
     password,
   });
