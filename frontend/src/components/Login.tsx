@@ -20,9 +20,13 @@ function Login() {
     try {
       const response = await request(login(), {
         method: "POST",
+        // data: {
+        //   email,
+        //   password,
+        // },
         data: {
-          email,
-          password,
+          email: email.trim().toLowerCase(),
+          password: password,
         },
       });
 
