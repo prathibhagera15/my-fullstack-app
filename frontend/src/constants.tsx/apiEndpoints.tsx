@@ -1,4 +1,6 @@
-const BASE_URL = "http://localhost:5000/api";
+// const BASE_URL = "http://localhost:5000/api";
+
+const BASE_URL = "https://my-fullstack-app-backend-4hn3.onrender.com/api";
 
 // Authentication APIs
 export const login = () => `${BASE_URL}/auth/login`;
